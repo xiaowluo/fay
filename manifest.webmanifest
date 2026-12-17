@@ -2,7 +2,7 @@
   "name": "菲菲認字",
   "short_name": "認字",
   "lang": "zh-Hant",
-  "description": "給小朋友認傳統漢字、拼部首、排句子和朗讀。",
+  "description": "給小朋友每天認五個傳統漢字、讀故事、排句子和朗讀。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

@@ -1,4 +1,4 @@
-var CACHE = "feifei-v2";
+var CACHE = "feifei-v3";
 var FILES = [
   "./",
   "./index.html",
